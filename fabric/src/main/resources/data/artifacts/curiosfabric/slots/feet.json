@@ -1,0 +1,6 @@
+{
+  "order": 200,
+  "icon": "artifacts:slot/feet",
+  "validators": ["curiosfabric:tag"],
+  "add_cosmetic": true
+}

@@ -40,6 +40,7 @@
   },
   "suggests": {
     "trinkets": "*",
+    "curiosfabric": "*",
     "accessories": "*",
     "cloth-config": "*",
     "transmog": "*",

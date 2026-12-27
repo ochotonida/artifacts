@@ -14,7 +14,7 @@ import top.theillusivec4.curios.client.render.CuriosLayer;
 public class CuriosCompatClient {
 
     public static void setup(IEventBus modBus) {
-        if (!ModCompat.CCLAYER.isLoaded()) {
+        if (!ModCompat.CCLAYER.isLoaded() && !ModCompat.CURIOSFABRIC_COMPAT.isLoaded()) {
             EquipmentRenderingManager.register(new CuriosRenderingHandler());
         }
 

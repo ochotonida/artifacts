@@ -21,6 +21,7 @@
   "client": [
     "ability.swiminair.client.GuiMixin",
     "client.GuiMixin",
+    "compat.curiosfabric.client.PlayerRendererMixin",
     "item.umbrella.client.LivingEntityRendererMixin"
   ],
   "injectors": {

@@ -12,7 +12,7 @@ import top.theillusivec4.curios.api.event.CurioChangeEvent;
 public class CuriosCompat {
 
     public static void setup() {
-        if (!ModCompat.CCLAYER.isLoaded()) {
+        if (!ModCompat.CCLAYER.isLoaded() && !ModCompat.CURIOSFABRIC_COMPAT.isLoaded()) {
             EquipmentSlotManager.register(new CuriosSlotProvider());
         }
         PlatformServices.getPlatformHelper().addItemRegistryCallback(item -> {

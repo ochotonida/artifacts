@@ -11,7 +11,7 @@ import io.wispforest.accessories.api.events.AccessoryChangeCallback;
 public class AccessoriesCompat {
 
     public static void setup() {
-        if (ModCompat.ACCESSORIES.isLoaded()) {
+        if (ModCompat.ACCESSORIES.isLoaded() && !ModCompat.CURIOSFABRIC_COMPAT.isLoaded()) {
             EquipmentSlotManager.register(new AccessoriesSlotProvider());
         }
         PlatformServices.getPlatformHelper().addItemRegistryCallback(item -> {
