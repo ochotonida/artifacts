@@ -6,7 +6,7 @@ import artifacts.integration.ModCompat;
 public class TrinketsCompatClient {
 
     public static void setup() {
-        if (!ModCompat.TCLAYER.isLoaded()) {
+        if (!ModCompat.TCLAYER.isLoaded() && !ModCompat.CURIOSFABRIC_COMPAT.isLoaded()) {
             EquipmentRenderingManager.register(new TrinketsRenderingHandler());
         }
     }

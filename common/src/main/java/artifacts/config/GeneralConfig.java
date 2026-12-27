@@ -99,6 +99,12 @@ public final class GeneralConfig extends ConfigManager {
                 .descriptionLine("and allow artifacts to be equipped in them")
                 .requiresRestart().build();
 
+        public final ConfigValue<Boolean> enableCuriosFabricCompat
+                = define("enableCuriosFabricCompat", true)
+                .descriptionLine("Whether Artifacts should add slots to the Curios Fabric menu,")
+                .descriptionLine("and allow artifacts to be equipped in them")
+                .requiresRestart().build();
+
         public final ConfigValue<Boolean> enableTrinketsCompat
                 = define("enableTrinketsCompat", true)
                 .descriptionLine("Whether Artifacts should add slots to the Trinket menu,")
@@ -114,7 +120,7 @@ public final class GeneralConfig extends ConfigManager {
         public final ConfigValue<Boolean> removeSlotRestrictions
                 = define("removeSlotRestrictions", false)
                 .descriptionLine("When enabled, allows any artifact to be equipped in any slot")
-                .descriptionLine("(Requires Curios or Trinkets, currently not compatible with Accessories)")
+                .descriptionLine("(Requires Curios, Curios Fabric or Trinkets, currently not compatible with Accessories)")
                 .requiresRestart().build();
 
         private Slots() {
@@ -126,6 +132,7 @@ public final class GeneralConfig extends ConfigManager {
             return StringRepresentable.fromValues(() -> new ConfigValue[]{
                     enableAccessoriesCompat,
                     enableCuriosCompat,
+                    enableCuriosFabricCompat,
                     enableTrinketsCompat,
                     addFaceSlot,
                     removeSlotRestrictions

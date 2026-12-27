@@ -15,6 +15,8 @@ public class ModCompat {
     public static final ModInfo CLOTH_CONFIG = new ModInfo("cloth-config", "cloth_config");
     public static final ModInfo CCLAYER = new ModInfo("cclayer");
     public static final ModInfo CURIOS = new ModInfo("curios");
+    public static final ModInfo CURIOSFABRIC = new ModInfo("curiosfabric");
+    public static final ModInfo CURIOSFABRIC_COMPAT = new ModInfo("curiosfabric-compat");
     public static final ModInfo TCLAYER = new ModInfo("tclayer");
     public static final ModInfo TRINKETS = new ModInfo("trinkets");
     public static final ModInfo ACCESSORIES = new ModInfo("accessories");

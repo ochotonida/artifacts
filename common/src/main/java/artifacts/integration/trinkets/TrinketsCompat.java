@@ -13,7 +13,7 @@ import net.minecraft.world.item.ItemStack;
 public class TrinketsCompat {
 
     public static void setup() {
-        if (!ModCompat.TCLAYER.isLoaded()) {
+        if (!ModCompat.TCLAYER.isLoaded() && !ModCompat.CURIOSFABRIC_COMPAT.isLoaded()) {
             EquipmentSlotManager.register(new TrinketsSlotProvider());
         }
         PlatformServices.getPlatformHelper().addItemRegistryCallback(item -> {

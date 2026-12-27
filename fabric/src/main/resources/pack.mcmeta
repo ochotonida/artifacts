@@ -27,6 +27,13 @@
         }
       },
       {
+        "directory": "overlay_curiosfabric_compat",
+        "condition": {
+          "condition": "fabric:all_mods_loaded",
+          "values": ["curiosfabric-compat"]
+        }
+      },
+      {
         "directory": "overlay_disable_accessories",
         "condition": {
           "condition": "fabric:not",
@@ -43,6 +50,16 @@
           "value": {
             "condition": "artifacts:config_value",
             "value": "slots.enableCuriosCompat"
+          }
+        }
+      },
+      {
+        "directory": "overlay_disable_curiosfabric",
+        "condition": {
+          "condition": "fabric:not",
+          "value": {
+            "condition": "artifacts:config_value",
+            "value": "slots.enableCuriosFabricCompat"
           }
         }
       },

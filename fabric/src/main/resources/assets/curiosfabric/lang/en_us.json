@@ -1,0 +1,12 @@
+{
+  "curiosfabric.identifier.head": "Head",
+  "curiosfabric.identifier.necklace": "Necklace",
+  "curiosfabric.identifier.hands": "Hands",
+  "curiosfabric.identifier.belt": "Belt",
+  "curiosfabric.identifier.feet": "Feet",
+  "curiosfabric.modifiers.head": "When on head:",
+  "curiosfabric.modifiers.necklace": "When around neck:",
+  "curiosfabric.modifiers.hands": "When on hands:",
+  "curiosfabric.modifiers.belt": "When worn as belt:",
+  "curiosfabric.modifiers.feet": "When on feet:"
+}

@@ -35,6 +35,7 @@ dependencies {
     include(implementation("com.electronwill.night-config:toml:${rootProject.night_config_version}"))
 
     modImplementation("dev.emi:trinkets:${rootProject.trinkets_version}")
+    modCompileOnly("io.github.fromthearakiel:curiosfabric:${rootProject.curiosfabric_version}:api@jar")
 
     modImplementation("com.terraformersmc:modmenu:${rootProject.mod_menu_version}") {
         transitive = false

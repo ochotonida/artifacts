@@ -43,6 +43,7 @@ public class WearableArtifactItem extends Item {
     public void appendHoverText(ItemStack itemStack, TooltipContext tooltipContext, List<Component> list, TooltipFlag tooltipFlag) {
         if (Artifacts.CONFIG.client.showTooltips.get()
                 && !ModCompat.CURIOS.isLoaded()
+                && !ModCompat.CURIOSFABRIC.isLoaded()
                 && !ModCompat.TRINKETS.isLoaded()
                 && !ModCompat.ACCESSORIES.isLoaded()
         ) {

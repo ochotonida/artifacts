@@ -6,7 +6,9 @@ import artifacts.client.item.ArtifactRenderers;
 import artifacts.client.mimic.MimicRenderer;
 import artifacts.event.ArtifactHooks;
 import artifacts.fabric.client.UmbrellaModelLoadingPlugin;
+import artifacts.fabric.integration.curiosfabric.CuriosFabricCompatClient;
 import artifacts.fabric.network.FabricClientNetworkHandler;
+import artifacts.integration.ModCompat;
 import artifacts.registry.ModEntityTypes;
 import artifacts.registry.ModKeyMappings;
 import net.fabricmc.api.ClientModInitializer;
@@ -29,6 +31,9 @@ public class ArtifactsFabricClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
         ArtifactsClient.setup();
+        if (ModCompat.CURIOSFABRIC.isLoaded()) {
+            CuriosFabricCompatClient.setup();
+        }
         ArtifactsClient.onClientStarted();
         FabricClientNetworkHandler.registerClientboundReceivers();
 

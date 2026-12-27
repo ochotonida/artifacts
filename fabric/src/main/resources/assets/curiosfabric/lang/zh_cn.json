@@ -1,0 +1,12 @@
+{
+  "curiosfabric.identifier.head": "头部",
+  "curiosfabric.identifier.necklace": "项链",
+  "curiosfabric.identifier.hands": "手部",
+  "curiosfabric.identifier.belt": "腰部",
+  "curiosfabric.identifier.feet": "脚部",
+  "curiosfabric.modifiers.head": "佩戴在头部时：",
+  "curiosfabric.modifiers.necklace": "佩戴在颈部时：",
+  "curiosfabric.modifiers.hands": "佩戴在手部时：",
+  "curiosfabric.modifiers.belt": "佩戴在腰部时：",
+  "curiosfabric.modifiers.feet": "佩戴在脚部时："
+}
